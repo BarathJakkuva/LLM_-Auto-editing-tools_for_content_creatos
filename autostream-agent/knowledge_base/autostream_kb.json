@@ -1,0 +1,67 @@
+{
+  "product": {
+    "name": "AutoStream",
+    "tagline": "Automated video editing tools for content creators",
+    "description": "AutoStream is an AI-powered SaaS platform that helps content creators automate their video editing workflow — from trimming and transitions to captions and exports — so you spend less time editing and more time creating."
+  },
+  "plans": {
+    "basic": {
+      "name": "Basic Plan",
+      "price_monthly": 29,
+      "price_annual": 249,
+      "features": [
+        "10 videos per month",
+        "720p resolution export",
+        "Auto-cut and trim",
+        "Basic transitions library",
+        "Email support (48h response)"
+      ],
+      "limitations": [
+        "No AI captions",
+        "No 4K export",
+        "No priority support"
+      ]
+    },
+    "pro": {
+      "name": "Pro Plan",
+      "price_monthly": 79,
+      "price_annual": 699,
+      "features": [
+        "Unlimited videos per month",
+        "4K resolution export",
+        "AI-generated captions",
+        "Advanced transitions & effects",
+        "Custom branding overlays",
+        "Priority 24/7 support",
+        "Analytics dashboard",
+        "Team collaboration (up to 3 seats)"
+      ],
+      "limitations": []
+    }
+  },
+  "policies": {
+    "refund": "No refunds are issued after 7 days from the date of purchase. Refund requests within the first 7 days are reviewed on a case-by-case basis.",
+    "support": "Basic plan users receive email support with a 48-hour response time. Pro plan users get 24/7 priority support via chat and email.",
+    "cancellation": "You can cancel your subscription at any time. Access continues until the end of your current billing period.",
+    "free_trial": "AutoStream offers a 7-day free trial on the Pro plan. No credit card required.",
+    "data_security": "All video data is encrypted at rest and in transit. AutoStream is SOC 2 Type II compliant."
+  },
+  "faqs": [
+    {
+      "question": "What platforms does AutoStream support?",
+      "answer": "AutoStream exports are optimized for YouTube, Instagram Reels, TikTok, Twitter/X, and LinkedIn. You can also export custom resolutions."
+    },
+    {
+      "question": "Can I upgrade or downgrade my plan?",
+      "answer": "Yes, you can switch plans anytime from your account dashboard. Upgrades take effect immediately; downgrades apply at the next billing cycle."
+    },
+    {
+      "question": "Does AutoStream work on mobile?",
+      "answer": "AutoStream is a web-based platform accessible on any modern browser. A dedicated mobile app is on the roadmap for Q3 2025."
+    },
+    {
+      "question": "Is there a team or agency plan?",
+      "answer": "The Pro plan includes up to 3 team seats. For larger agencies, contact our sales team for custom enterprise pricing."
+    }
+  ]
+}
