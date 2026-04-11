@@ -18,7 +18,7 @@ load_dotenv()
 # Validate API key early
 # REPLACE with:
 if not os.getenv("GOOGLE_API_KEY"):
-    os.environ["GOOGLE_API_KEY"] = "AIzaSyBH6XYKz3N7fdEgRz3ZSJSbQGKoigcWC4k"
+    os.environ["GOOGLE_API_KEY"] = "AIzaSyBH6XY****************************z3ZSJSbQGKoigcWC4k"
 
 from agent.agent import chat, initial_state  # noqa: E402 (after env check)
 
